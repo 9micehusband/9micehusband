@@ -1,4 +1,4 @@
-## Hi there 👋
+## кто прочитал тот красавчмк👋
 
 <!--
 **9micehusband/9micehusband** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
