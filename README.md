@@ -1,16 +1,16 @@
 ## да я электрик минимум лямчик киловат 💯💯💯
 
 
-**9micehusband/9micehusband** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**9micehusband/9micehusband** добро пожаловать на мою няшную Тик-Ток страницу
 
-Here are some ideas to get you started:
+Чтобы бы вы хотели со мной сделать:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
+- 🔭 убить
+- 🌱 продать 
+- 👯 прогулять концерт со мной
+- 🤔 потягать за волосы
+- 💬 купить мне маккомбо
+- 📫 научить меня арабскому
+- 😄 сделать дэп
 - ⚡ Fun fact: меня бил папа
 
